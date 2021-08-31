@@ -4,7 +4,7 @@ The major components of the platform will be released in sequence as they are re
 * __0.2: Model Runtime for Python 🠤__
 * 0.3: Data Service
 * 0.4: Orchestrator
-* 0.5: Platform Gateway
+* __0.5: Platform Gateway (early implementation, 50% complete)__
 * 0.6: Policy Service
 * 0.7: Hadoop plugins
 * 0.8: AWS plugins
@@ -32,7 +32,9 @@ Orchestrate jobs on the platform, using the TRAC metadata to build instructions 
 
 ### Platform Gateway
 
-A development version of the gateway supporting REST/JSON on HTTP/1.1 exists to support development. Once the first four components are complete, this will be replaced with a full implementation supporting both REST/JSON and gRPC/proto with ALPN. Authentication hooks in the gateway will be added at this point and an authentication token passed to the backend TRAC service components. Static content passthrough will be supported. Routing and load balancing (using gRPC LB protocol) may be omitted in the initial version as they can be provided at the infrastructure level.
+Request translation and routing, the current implementation supports gRPC, gRPC-Web, REST/JSON, HTTP proxy and HTTP 1 -> 2 framing. Development of the core functionality was brought forward to support development of client applications.
+
+Once the first four components are complete, this will be extended to support protocol negotiation and the full matrix of HTTP 1 and 2 clients and servers, as well as plugins for authentication hooks and role-mapping into JWT tokens. Initial support for load balancing (using gRPC LB protocol) may not be included, as infrastructure-level solutions are easy to configure on all major cloud platforms.
 
 ### Policy Service
 
