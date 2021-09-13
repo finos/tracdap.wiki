@@ -2,7 +2,7 @@ The major components of the platform will be released in sequence as they are re
 
 * 0.1: Metadata Service ✓
 * 0.2: Model Runtime for Python ✓
-* __0.3: Data Service 🠤__
+* __0.3: Data Service ←__
 * 0.4: Orchestrator
 * __0.5: Platform Gateway (early implementation, 50% complete)__
 * 0.6: Policy Service
