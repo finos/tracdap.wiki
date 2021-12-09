@@ -2,9 +2,9 @@ The major components of the platform will be released in sequence as they are re
 
 * 0.1: Metadata Service ✓
 * 0.2: Model Runtime for Python ✓
-* __0.3: Data Service ←__
-* 0.4: Orchestrator
-* __0.5: Platform Gateway (early implementation, 50% complete)__
+* 0.3: Data Service ✓
+* __0.4: Orchestrator ←__
+* 0.5: Platform Gateway (early implementation, 50% complete)
 * 0.6: Policy Service
 * 0.7: Hadoop plugins
 * 0.8: AWS plugins
