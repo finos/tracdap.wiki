@@ -1,5 +1,11 @@
 _A next-generation data and analytics platform for use in highly regulated environments_
 
-Following the release of TRAC 0.1 under an Apache license we will be publishing a collection of documentation, information and resources to support the use of the platform. Please bear with us while we get some of that ready!
+TRAC D.A.P. is now part of FINOS! Version 0.4.0 is the first version released under the FINOS banner.
 
-In the meantime, you can take a look at our [Development Roadmap](Development-Roadmap).
+These resources are available to learn more about TRAC:
+
+* Documentation: [tracdap on ReadTheDocs](https://tracdap.readthedocs.io/en/stable)
+* Model runtime for Python: [tracdap-runtime on PyPI](https://pypi.org/project/tracdap-runtime/)
+* Web API package: [@finos/tracdap-web-api on NPM](https://www.npmjs.com/package/@finos/tracdap-web-api)
+
+We will be publishing more documentation and resources with each release, please bear with us while we get some of that ready! In the meantime, you can take a look at our [Development Roadmap](Development-Roadmap).
