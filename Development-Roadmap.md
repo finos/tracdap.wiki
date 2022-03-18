@@ -3,16 +3,17 @@ The major components of the platform will be released in sequence as they are re
 * 0.1: Metadata Service ✓
 * 0.2: Model Runtime for Python ✓
 * 0.3: Data Service ✓
-* __0.4: Orchestrator ←__
-* 0.5: Platform Gateway (early implementation, 50% complete)
+* 0.4: TRAC D.A.P. moves to FINOS ✓
+* __0.5: Orchestrator ←__
 * 0.6: Policy Service
-* 0.7: Hadoop plugins
-* 0.8: AWS plugins
-* 0.9: GCP plugins
+* 0.7: Platform Gateway (early implementation, 50% complete)
+* 0.8: Hadoop plugins
+* 0.9: AWS plugins
+* 0.10: GCP plugins
 
 Nobody has asked us for an Azure backend yet, please get in touch if you'd like to help with that!
 
-The initial version of each component will include the core functionality needed to make it work and local implementations of the backend plugin APIs. A key milestone occurs at release 0.4, when it becomes possible to run a job end-to-end in a local environment.
+The initial version of each component will include the core functionality needed to make it work and local implementations of the backend plugin APIs. A key milestone occurs at release 0.5, when it becomes possible to run a job end-to-end in a local environment.
 
 ### Metadata Service
 
