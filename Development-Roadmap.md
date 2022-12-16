@@ -1,19 +1,18 @@
-The major components of the platform will be released in sequence as they are ready. Here is the expected sequence:
+We are working hard to release all the major capabilities of the platform in the open source edition of TRAC. This list is an overview of the major capabilities that have been released so far, as well as those that are in progress and planned for the near future.
 
 * 0.1: Metadata Service ✓
 * 0.2: Model Runtime for Python ✓
 * 0.3: Data Service ✓
 * 0.4: Local execution, TRAC D.A.P. moves to FINOS ✓
-* __0.5: Orchestrator ←__
-* 0.6: Policy Service
-* 0.7: Platform Gateway (early implementation, 50% complete)
-* 0.8: Hadoop plugins
-* 0.9: AWS plugins
-* 0.10: GCP plugins
+* 0.5: Orchestrator, gateway & authentication ✓
+* __0.6: Cloud storage & data enhancements ←__
+* 0.7: Policy service, fine-grained access control
+* 0.8: Advanced analytics
 
-Nobody has asked us for an Azure backend yet, please get in touch if you'd like to help with that!
+You can get up to date information from our [high level milestones](https://github.com/finos/tracdap/milestones)
 
-The initial version of each component will include the core functionality needed to make it work and local implementations of the backend plugin APIs. A key milestone occured at release 0.4, when it became possible to run a model end-to-end in a local environment. Release 0.5 will expand this with the capability to run multi-model workflows.
+As well as these functional areas, we are constantly working on deployment patterns, developer experience, documentation, compliance and enterprise readiness. Our goal is to make the platform as easy to use and deploy as possible, and answer most enterprise compliance requirements out of the box.
+
 
 ### Metadata Service
 
@@ -33,14 +32,23 @@ Orchestrate jobs on the platform, using the TRAC metadata to build instructions 
 
 ### Platform Gateway
 
-Request translation and routing, the current implementation supports gRPC, gRPC-Web, REST/JSON, HTTP proxy and HTTP 1 -> 2 framing. Development of the core functionality was brought forward to support development of client applications.
+Request translation and routing, the current implementation supports gRPC, gRPC-Web, REST/JSON, HTTP proxy and HTTP 1 -> 2 framing.
+Web sockets support will be added in 0.6, for gRPC client-streaming uploads. The gateway provides authentication using a provider mechanism that intercepts incoming requests. Providers can be added using the TRAC plugin mechanism, results from the provider are assembled into JWT which is used in the core platform services.
 
-Once the first four components are complete, this will be extended to support protocol negotiation and the full matrix of HTTP 1 and 2 clients and servers, as well as plugins for authentication hooks and role-mapping into JWT tokens. Initial support for load balancing (using gRPC LB protocol) may not be included, as infrastructure-level solutions are easy to configure on all major cloud platforms.
+_In live deployments some capabilities of the gateway may be provided by cloud services or standard infrastructure offerings - routing, load balancing etc. It is fine to use some capabilities of the TRAC gateway and not others._
+
+### Cloud Platform Plugins
+
+Implementation of the platform plugins allows TRAC to use the native services of each platform for data/compute tasks, as well as providing integration into other platform services (e.g. secret management).
 
 ### Policy Service
 
 Object-level access control, sign-off, resource allocation and business vocabulary are all managed by the policy service. All these features are configured using policy objects and processed through a generic policy engine, to separate application workflow from the TRAC platform. Separation between applications can be achieved using either logical "applications" in the policy service (which can share resources according to their access control policies) or physically separated tenants (which must import / export resources and use separate service accounts for communicating with back-end resources).
 
-### Hadoop & Cloud Platform Plugins
+### Advanced Analytics
 
-Implementation of the platform plugins allows TRAC to use the native services of each platform for data/compute tasks, as well as providing integration into other platform services (e.g. key management).
+Dynamic SQL push down allows optimized querying over all data held in the TRAC platform, using query capabilities of the underlying technology stack (Big Query, Athena, Data Lake Analytics, HIVE). In-chain overlays allow models or SQL fragments to be inserted into a calculation chain as part of a model run.
+
+### Deployment and compliance
+
+Deployable packages for the platform and core plugins are published with every release of TRAC. Packages for model and app developers are available on PyPI and NPM and the platform libraries are available in Maven. Each release also includes a compliance report, with outputs from the compliance scans on all platform components, available on the GitHub releases page.
