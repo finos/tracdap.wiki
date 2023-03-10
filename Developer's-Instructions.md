@@ -64,6 +64,21 @@ Afterwards it should be enough to select the newly created run configuration and
 
 Note: By default the configuration of git is not set up, therefore the test for cloning a model code from a repository fails. This is normal for time being.
 
+## Code structure - high level
+
+- dev - general configuration and tools
+- dist - deployment scripts and template configuration
+- doc - documentation
+- examples - example applications using TRAC Engine API (in JavaScript and Python)
+- gradle - configuration of Gradle
+- tracdap-api - API definition in Google's Protocol Buffers format
+- tracdap-libs - the source code of several basic modules for TRAC Engine
+- tracdap-plugins - the source code of several plugins (for storage, config, etc.)
+- tracdap-runtime - the source code of the runtime (in Python)
+- tracdap-services - the source code for TRAC Engine services 
+- tracdap-tools - tools for deploying MetaDB and the secret tool
+
+If you are unsure where to look for the Java code you need to modify, start searching tracdap-api, tracdap-libs and tracdap-services. 
 
 
 
