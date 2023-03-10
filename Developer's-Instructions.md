@@ -17,8 +17,19 @@ Please, note, that we will not cover installation of above mentioned packages in
 
 To start working on development of TRAC D.A.P. you need to: 
 - install the software mentioned above in the introduction
-- clone the repository from GitHub.com:
-`git clone https://github.com/finos/tracdap.git`
+- in the working directory, using command line (`cmd.exe` in Windows or bash in Linux):
+> - clone the repository from GitHub.com: `git clone https://github.com/finos/tracdap.git`
+> - create a `venv` environment: `python -m venv tracvenv`
+> - activate the `venv` environment: `tracvenv\Scripts\activate.bat` (in Windows) or `tracvenv/Scripts/activate` (in Linux)
+> - install required packages in the `venv` environment: `pip install -r tracdap\tracdap-runtime\python\requirements.txt` (in Windows) or `pip install -r tracdap/tracdap-runtime/python/requirements.txt` (in Linux)
+- open IntelliJ IDE, open `tracdap` folder as a new project and follow the steps:
+> - use `dev/ide/copy_settings.bat` (in Windows) or `dev/ide/copy_settings.sh` (in Linux) to copy run configurations to `.idea` folder, which make them available in the run configurations menu of the IDE
+> - set up SDK for tracdap-runtime module: 
+> > - open Project Structure window (select File > Project Structure or press F4)
+> > - find tracdap-runtime-py module 
+
+
+
 
 
 
