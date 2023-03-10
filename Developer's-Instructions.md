@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 In this document we describe how to set up a development environment for TRAC D.A.P. 
 
@@ -30,7 +30,15 @@ To start working on development of TRAC D.A.P. you need to:
 > > - in the Dependencies tab, in Module SDK drop down menu select "Add SDK" and then "Python SDK..."
 > > - in the Add Python Interpreter window select "Existing environment" and provide the path to Python interpreter in the `venv` environment, for instance: `C:\Users\user_name\tracvenv\Scripts\python.exe`
 
+## Running tests locally
 
+With the configuration described above you will be able to run unit tests for any of the TRAC Engine service. To do it, it is enough to start the application using one of the predefined run configurations: "Unit tests: -gateway", "Unit tests: -lib-common", and so on.
+
+To run any example or test for the runtime (Python code), it is necessary to perform the following steps:
+- start "Build runtime (PY): Codegen" run configuration
+- start "Build runtime (PY): Dist" run configuration 
+- find the name of the .whl file in tracdap-runtime/python/build/dist
+- use that file name (with its path) to install the TRAC module in the `venv` environment - in the command line with activated `venv` environment run: `pip install file_path\file_name.whl`, for instance: `pip install tracdap-runtime/python/build/dist/tracdap_runtime-0.5.25+dev15.g5f9964b-py3-none-any.whl`
 
 
 
