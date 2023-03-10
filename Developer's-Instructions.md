@@ -25,8 +25,12 @@ To start working on development of TRAC D.A.P. you need to:
 - open IntelliJ IDE, open `tracdap` folder as a new project and follow the steps:
 > - use `dev/ide/copy_settings.bat` (in Windows) or `dev/ide/copy_settings.sh` (in Linux) to copy run configurations to `.idea` folder, which make them available in the run configurations menu of the IDE
 > - set up SDK for tracdap-runtime module: 
-> > - open Project Structure window (select File > Project Structure or press F4)
-> > - find tracdap-runtime-py module 
+> > - open Project Structure window (click tracdap-runtime > Python folder in project tree and select File > Project Structure or press F4)
+> > - in the Project Structure window make sure, that tracdap-runtime-py module is marked on the list of Modules
+> > - in the Dependencies tab, in Module SDK drop down menu select "Add SDK" and then "Python SDK..."
+> > - in the Add Python Interpreter window select "Existing environment" and provide the path to Python interpreter in the `venv` environment, for instance: `C:\Users\user_name\tracvenv\Scripts\python.exe`
+
+
 
 
 
