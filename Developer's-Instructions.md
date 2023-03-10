@@ -29,6 +29,10 @@ To start working on development of TRAC D.A.P. you need to:
 > > - in the Project Structure window make sure, that tracdap-runtime-py module is marked on the list of Modules
 > > - in the Dependencies tab, in Module SDK drop down menu select "Add SDK" and then "Python SDK..."
 > > - in the Add Python Interpreter window select "Existing environment" and provide the path to Python interpreter in the `venv` environment, for instance: `C:\Users\user_name\tracvenv\Scripts\python.exe`
+- set up default tenant name and description:
+> - open "Tools: Deploy Meta DB" run configuration for editing
+> - in the run parameters field add: `--task add_tenant ACME_CORP "ACME Corp"`
+> - save the run configuration and start it
 
 ## Running tests locally
 
