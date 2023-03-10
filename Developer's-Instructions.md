@@ -8,7 +8,6 @@ The recommended software for development of the code from this repository includ
 - Jet Brain's IntelliJ IDEA - runtime version 17+, Community Edition - see: https://www.jetbrains.com/idea/download/
 - OpenJDK Temurin - see: https://adoptium.net/
 - Python 3.11 - see: https://www.python.org/downloads/
-- Python's `venv` module - see: https://docs.python.org/3/library/venv.html
 - git (any implementation)
 
 Please, note, that we will not cover installation of above mentioned packages in this document. For installation instructions search the websites mentioned by each of the packages.
