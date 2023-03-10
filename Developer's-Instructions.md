@@ -56,6 +56,10 @@ To start the E2E test it is necessary to create a new run configuration (for tim
 > - in the Tags field type: `int-e2e`
 > - in the environment variables field define the variable `TRAC_EXEC_DIR` and assign the path to the parrent folder of the project there, for example: `TRAC_EXEC_DIR=C:\Users\user-name\myworkingfolder`
 
+Afterwards it should be enough to select the newly created run configuration and start it to perform E2E testing.
+
+Note: By default the configuration of git is not set up, therefore the test for cloning a model code from a repository fails. This is normal for time being.
+
 
 
 
