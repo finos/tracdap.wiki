@@ -9,3 +9,5 @@ These resources are available to learn more about TRAC:
 * Web API package: [@finos/tracdap-web-api on NPM](https://www.npmjs.com/package/@finos/tracdap-web-api)
 
 We will be publishing more documentation and resources with each release, please bear with us while we get some of that ready! In the meantime, you can take a look at our [Development Roadmap](Development-Roadmap).
+
+If you are a developer contributing to this project, make sure you know all the information provided in [Developer's Instructions](Developer's-Instructions)
