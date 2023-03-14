@@ -2,7 +2,7 @@ We are working hard to release all the major capabilities of the platform in the
 
 You can get up to date information from our [high level milestones](https://github.com/finos/tracdap/milestones).
 
-__Core features__
+### Core features
 
 * 0.1: Metadata Service ✓
 * 0.2: Model Runtime for Python ✓
@@ -15,12 +15,12 @@ __Core features__
 
 You can see details of the these components and the capabilities they provide on the [platform components](Platform-Components) page.
 
-__Post 1.0 features:__
+### Post 1.0 features
 
 * TRAC Shell - interactive model development tools with remote execution
 * Event-based models - spot decisions or classifications based on individual data points
 
-__Plugins__
+### Plugins
 
 These plugins are available today:
 
@@ -36,5 +36,7 @@ These plugins are planned as part of the core platform:
 * Authentication: SAML
 
 You can also write your own plugins for any of the capabilities exposed by the TRAC platform. If you would like a plugin and think it would also be useful to others please [get in touch](https://github.com/finos/tracdap/issues) and we can discuss adding it to the core platform.
+
+### Other assets
 
 As well as these functional areas, we are constantly working on deployment patterns, developer experience, documentation, compliance and enterprise readiness. Our goal is to make the platform as easy to use and deploy as possible, and answer most enterprise compliance requirements out of the box.
