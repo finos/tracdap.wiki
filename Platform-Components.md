@@ -19,7 +19,7 @@ Orchestrate jobs on the platform, using the TRAC metadata to build instructions 
 ### Platform Gateway
 
 Request translation and routing, the current implementation supports gRPC, gRPC-Web, REST/JSON, HTTP proxy and HTTP 1 -> 2 framing.
-Web sockets support will be added in 0.6, for gRPC client-streaming uploads. The gateway provides authentication using a provider mechanism that intercepts incoming requests. Providers can be added using the TRAC plugin mechanism, results from the provider are assembled into JWT which is used in the core platform services.
+Web sockets support was added in the 0.5 series, for gRPC client-streaming uploads. The gateway provides authentication using a provider mechanism that intercepts incoming requests. Providers can be added using the TRAC plugin mechanism, results from the provider are assembled into JWT which is used in the core platform services.
 
 _In live deployments some capabilities of the gateway may be provided by cloud services or standard infrastructure offerings - routing, load balancing etc. It is fine to use some capabilities of the TRAC gateway and not others._
 
