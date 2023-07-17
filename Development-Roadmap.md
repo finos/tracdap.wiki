@@ -25,13 +25,13 @@ You can see details of the these components and the capabilities they provide on
 These plugins are available today:
 
 * Metadata (SQL / cloud SQL): H2 (local), MySQL, MariaDB, PostgreSQL, Microsoft SQL Server
-* Storage: Local, remote (mounted filesystem), AWS S3 (includes NetApp), GCP Cloud Storage (in progress)
+* Storage: Local, remote (mounted filesystem), AWS S3 (includes NetApp), Google GCS, Azure BLOB (in progress)
 * Execution: Local, remote (SSH)
 * Authentication: Guest, basic / built-in, OpenID
 
 These plugins are planned as part of the core platform:
 
-* Storage: Azure, HDFS
+* Storage: HDFS
 * Execution: Kubernetes, AWS Batch, Hadoop YARN
 * Authentication: SAML
 
