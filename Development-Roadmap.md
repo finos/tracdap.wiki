@@ -9,7 +9,7 @@ You can get up to date information from our [high level milestones](https://gith
 * 0.3: Data Service ✓
 * 0.4: Local execution, TRAC D.A.P. moves to FINOS ✓
 * 0.5: Orchestrator, gateway & authentication ✓
-* __0.6: Cloud storage & data enhancements ←__
+* __0.6: Cloud storage & data enhancements ✓__
 * 0.7: Policy service, fine-grained access control
 * 0.8: Advanced analytics
 
@@ -25,15 +25,15 @@ You can see details of the these components and the capabilities they provide on
 These plugins are available today:
 
 * Metadata (SQL / cloud SQL): H2 (local), MySQL, MariaDB, PostgreSQL, Microsoft SQL Server
-* Storage: Local, remote (mounted filesystem), AWS S3 (includes NetApp), Google GCS, Azure BLOB (in progress)
+* Storage: Local, remote (mounted filesystem), AWS S3 (includes NetApp), Google GCS, Azure BLOB
 * Execution: Local, remote (SSH)
-* Authentication: Guest, basic / built-in, OpenID
+* Authentication: Guest, basic / built-in
 
 These plugins are planned as part of the core platform:
 
 * Storage: HDFS
 * Execution: Kubernetes, AWS Batch, Hadoop YARN
-* Authentication: SAML
+* Authentication: SAML, OpenID
 
 You can also write your own plugins for any of the capabilities exposed by the TRAC platform. If you would like a plugin and think it would also be useful to others please [get in touch](https://github.com/finos/tracdap/issues) and we can discuss adding it to the core platform.
 
