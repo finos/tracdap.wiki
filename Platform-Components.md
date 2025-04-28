@@ -23,10 +23,6 @@ Web sockets support was added in the 0.5 series, for gRPC client-streaming uploa
 
 _In live deployments some capabilities of the gateway may be provided by cloud services or standard infrastructure offerings - routing, load balancing etc. It is fine to use some capabilities of the TRAC gateway and not others._
 
-### Policy Service
-
-Object-level access control, sign-off, resource allocation and business vocabulary are all managed by the policy service. All these features are configured using policy objects and processed through a generic policy engine, to separate application workflow from the TRAC platform. Separation between applications can be achieved using either logical "applications" in the policy service (which can share resources according to their access control policies) or physically separated tenants (which must import / export resources and use separate service accounts for communicating with back-end resources).
-
 ### Advanced Analytics
 
 Dynamic SQL push down allows optimized querying over all data held in the TRAC platform, using query capabilities of the underlying technology stack (Big Query, Athena, Data Lake Analytics, HIVE). In-chain overlays allow models or SQL fragments to be inserted into a calculation chain as part of a model run.
